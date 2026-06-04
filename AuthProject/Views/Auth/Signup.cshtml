@@ -1,0 +1,56 @@
+﻿@model AuthProject.Models.ViewModels.RegisterVM
+@{
+    ViewData["Title"] = "Signup";
+}
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Signup</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/AuthProject.styles.css" asp-append-version="true" />
+</head>
+<body>
+
+   
+    <div class="container p-5">
+    <h1>SignUp</h1>
+
+    <form method="post" asp-controller="Auth" asp-action="Signup">
+        <div class="form-group mt-3">
+            <label asp-for="UserName" class="form-label"></label>
+            <input type="text" class="form-control" asp-for="UserName" placeholder="Enter User Name">
+            <span asp-validation-for="UserName" class="text-danger"></span>
+        </div>
+        <div class="form-group mt-3">
+            <label asp-for="UserEmail" class="form-label"></label>
+            <input type="email" class="form-control" asp-for="UserEmail" placeholder="Enter User Email">
+            <span asp-validation-for="UserEmail" class="text-danger"></span>
+        </div>
+        <div class="form-group mt-3">
+            <label asp-for="Password" class="form-label"></label>
+            <input type="password" class="form-control" asp-for="Password" placeholder="Enter User Password">
+            <span asp-validation-for="Password" class="text-danger"></span>
+        </div>
+        <div class="form-group mt-3">
+            <label asp-for="ConfirmPassword" class="form-label"></label>
+            <input type="password" class="form-control" asp-for="ConfirmPassword" placeholder="Enter User Confirm Password">
+            <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+        </div>
+        <div class="form-group mt-3">
+            <input type="submit" class="btn btn-info btn-lg" value="Signup">
+        </div>
+    </form>
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+</body>
+</html>

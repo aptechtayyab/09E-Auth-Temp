@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Int\\source\\repos\\AuthProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8D666B-18AB-4971-A375-8DE5F41C954C}|AuthProject\\AuthProject.csproj|c:\\users\\int\\source\\repos\\authproject\\authproject\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A8D666B-18AB-4971-A375-8DE5F41C954C}|AuthProject\\AuthProject.csproj|solutionrelative:authproject\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8D666B-18AB-4971-A375-8DE5F41C954C}|AuthProject\\AuthProject.csproj|c:\\users\\int\\source\\repos\\authproject\\authproject\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A8D666B-18AB-4971-A375-8DE5F41C954C}|AuthProject\\AuthProject.csproj|solutionrelative:authproject\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Views\\Admin\\Dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AuthProject\\Views\\Admin\\Dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Views\\Customer\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AuthProject\\Views\\Customer\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8D666B-18AB-4971-A375-8DE5F41C954C}|AuthProject\\AuthProject.csproj|c:\\users\\int\\source\\repos\\authproject\\authproject\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A8D666B-18AB-4971-A375-8DE5F41C954C}|AuthProject\\AuthProject.csproj|solutionrelative:authproject\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8D666B-18AB-4971-A375-8DE5F41C954C}|AuthProject\\AuthProject.csproj|c:\\users\\int\\source\\repos\\authproject\\authproject\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A8D666B-18AB-4971-A375-8DE5F41C954C}|AuthProject\\AuthProject.csproj|solutionrelative:authproject\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Views\\Auth\\Signin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AuthProject\\Views\\Auth\\Signin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Views\\Auth\\Signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AuthProject\\Views\\Auth\\Signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "AuthProject\\Views\\Customer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "AuthProject\\Views\\Customer\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T11:32:01.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "AuthProject\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "AuthProject\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T11:31:35.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "AuthProject\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "AuthProject\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T11:31:04.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "AuthProject\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "AuthProject\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T11:30:35.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Signin.cshtml",
+              "DocumentMoniker": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Views\\Auth\\Signin.cshtml",
+              "RelativeDocumentMoniker": "AuthProject\\Views\\Auth\\Signin.cshtml",
+              "ToolTip": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Views\\Auth\\Signin.cshtml",
+              "RelativeToolTip": "AuthProject\\Views\\Auth\\Signin.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T11:15:04.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Models\\User.cs",
+              "RelativeDocumentMoniker": "AuthProject\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Models\\User.cs",
+              "RelativeToolTip": "AuthProject\\Models\\User.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T11:01:50.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Signup.cshtml",
+              "DocumentMoniker": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Views\\Auth\\Signup.cshtml",
+              "RelativeDocumentMoniker": "AuthProject\\Views\\Auth\\Signup.cshtml",
+              "ToolTip": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Views\\Auth\\Signup.cshtml",
+              "RelativeToolTip": "AuthProject\\Views\\Auth\\Signup.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T11:00:00.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AuthProject\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Int\\source\\repos\\AuthProject\\AuthProject\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AuthProject\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAcwE8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T10:59:21.984Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
